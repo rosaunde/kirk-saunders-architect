@@ -1,0 +1,424 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kirk Saunders Architect — Laguna Beach</title>
+<meta name="description" content="Selected residential and commercial work by Kirk Saunders, architect, Laguna Beach, California.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400;1,600&family=Work+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F3EEE1; --sand-2:#EAE3D2; --ink:#23201B; --ink-2:#5A544A;
+  --teal:#1E4A47; --teal-2:#2F6B66; --clay:#A2701E; --rule:#D8CFBB;
+  --card:#FBF8F1; --shadow:0 1px 2px rgba(35,32,27,.06),0 8px 28px rgba(35,32,27,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --sand:#15140F; --sand-2:#1D1B15; --ink:#EDE7D9; --ink-2:#A79F8E;
+    --teal:#5FB3A6; --teal-2:#7FC9BD; --clay:#C79233; --rule:#332F26;
+    --card:#1C1A14; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.45);
+  }
+}
+:root[data-theme="dark"]{
+  --sand:#15140F; --sand-2:#1D1B15; --ink:#EDE7D9; --ink-2:#A79F8E;
+  --teal:#5FB3A6; --teal-2:#7FC9BD; --clay:#C79233; --rule:#332F26;
+  --card:#1C1A14; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);
+  font-family:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.serif{font-family:"Fraunces","Iowan Old Style",Georgia,serif}
+
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero .scrim{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(10,14,13,.34) 0%,rgba(10,14,13,.10) 34%,rgba(10,14,13,.62) 74%,rgba(10,14,13,.88) 100%)}
+.hero .inner{position:relative;z-index:2;width:100%;padding:0 0 60px;
+  text-shadow:0 1px 14px rgba(8,10,10,.55)}
+.hero h1{font-family:"Fraunces",Georgia,serif;font-weight:600;color:#fff;
+  font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.02;margin:.15em 0 .18em;letter-spacing:-.015em}
+.hero h1 em{font-style:italic;font-weight:400}
+.hero .eyebrow{color:rgba(255,255,255,.82)}
+.hero .sub{color:rgba(255,255,255,.90);max-width:52ch;font-size:1.1rem;margin:0;
+  padding-top:14px;border-top:1px solid rgba(255,255,255,.28)}
+
+/* about */
+.about{padding:76px 0 56px;border-bottom:1px solid var(--rule)}
+.about p{margin:0 0 1.05em;font-size:1.06rem}
+.about .lead{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.5rem,2.9vw,2.05rem);
+  line-height:1.34;color:var(--teal);max-width:30ch;margin:.5em 0 1.4em;letter-spacing:-.01em}
+.about .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}
+.about .cols p:last-child{margin-bottom:0}
+.about .closing{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.22rem;
+  color:var(--teal);margin:40px 0 0;padding-top:26px;border-top:1px solid var(--rule)}
+blockquote{margin:0;padding:22px 26px;background:var(--card);border-left:3px solid var(--clay);
+  box-shadow:var(--shadow);border-radius:2px}
+blockquote p{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.16rem;
+  line-height:1.5;margin:0 0 .6em}
+blockquote .attr{font-size:12px}
+
+/* index */
+.index{padding:56px 0;border-bottom:1px solid var(--rule)}
+.index ol{list-style:none;margin:18px 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2px 34px}
+.index li{border-top:1px solid var(--rule)}
+.index a{display:flex;gap:14px;align-items:baseline;padding:11px 2px;
+  text-decoration:none;color:var(--ink)}
+.index a:hover{color:var(--teal)}
+.index .yr{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-2);min-width:3.2em}
+.index .nm{flex:1}
+.index .dot{width:6px;height:6px;border-radius:50%;background:var(--clay);flex:none}
+.index .dot.off{background:var(--rule)}
+
+/* projects */
+.proj{padding:92px 0;border-bottom:1px solid var(--rule)}
+.proj .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start;margin-bottom:34px}
+.proj .head.solo{grid-template-columns:1fr;gap:0}
+.proj h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(1.9rem,3.4vw,2.9rem);
+  line-height:1.08;margin:.18em 0 .28em;letter-spacing:-.012em}
+.proj .addr{margin:0 0 6px}
+.proj .meta{margin:0;color:var(--ink-2);font-size:.95rem}
+.proj .lede{font-family:"Fraunces",Georgia,serif;font-size:1.28rem;line-height:1.5;
+  color:var(--teal);margin:0 0 .8em}
+.proj .body{margin:0}
+.proj .credit{margin-top:20px;padding-top:12px;border-top:1px solid var(--rule)}
+
+figure{margin:0}
+figcaption{margin-top:9px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;
+  letter-spacing:.05em;color:var(--ink-2)}
+.heroshot{margin:0 0 12px}
+.heroshot img{width:100%;height:auto;border-radius:2px;box-shadow:var(--shadow)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.gal button{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%;font:inherit;text-align:left}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;box-shadow:var(--shadow);
+  transition:transform .35s ease, filter .35s ease}
+.gal button:hover img{transform:scale(1.012);filter:brightness(1.04)}
+.gal figcaption{margin-top:7px}
+
+/* undocumented */
+.proj.nodoc{position:relative;overflow:hidden}
+.proj.nodoc .ghost{position:absolute;right:-.06em;top:50%;transform:translateY(-50%);
+  font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(7rem,20vw,15rem);
+  line-height:.8;color:var(--ink);opacity:.055;pointer-events:none;user-select:none;z-index:0}
+.proj.nodoc .head{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.status{margin-top:16px;padding:13px 16px;background:var(--sand-2);border-radius:2px;
+  border-left:2px solid var(--rule);font-size:.94rem;color:var(--ink-2)}
+
+footer{padding:72px 0 90px}
+footer .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+footer h3{font-family:"Fraunces",Georgia,serif;font-size:1.5rem;margin:.2em 0 .5em}
+footer p{margin:.25em 0}
+.note{margin-top:44px;padding-top:20px;border-top:1px solid var(--rule);font-size:.9rem;color:var(--ink-2)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(8,10,10,.95);z-index:99;display:none;
+  align-items:center;justify-content:center;flex-direction:column;padding:30px}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:82vh;width:auto;height:auto;object-fit:contain;border-radius:2px}
+.lb .cap{color:rgba(255,255,255,.75);font-family:"IBM Plex Mono",monospace;font-size:12px;
+  letter-spacing:.05em;margin-top:14px;text-align:center;max-width:70ch}
+.lb .x,.lb .nav{position:absolute;background:none;border:0;color:#fff;cursor:pointer;
+  font-size:30px;line-height:1;padding:14px;opacity:.65}
+.lb .x:hover,.lb .nav:hover{opacity:1}
+.lb .x{top:12px;right:16px}
+.lb .prev{left:10px;top:50%;transform:translateY(-50%)}
+.lb .next{right:10px;top:50%;transform:translateY(-50%)}
+
+.proj .projname{margin:.12em 0 10px;font-family:"Fraunces",Georgia,serif;font-style:italic;
+  font-weight:400;font-size:1.12rem;line-height:1.3;color:var(--clay)}
+.proj .meta .city{color:var(--ink-2)}
+.index .nm em{font-style:italic;font-family:"Fraunces",Georgia,serif;color:var(--ink-2);
+  font-size:.92em;margin-left:.5em}
+.caveat{margin:14px 0 0;max-width:68ch;font-size:.95rem;color:var(--ink-2)}
+
+@media (max-width:860px){
+  .about .cols,.proj .head,footer .grid{grid-template-columns:1fr;gap:26px}
+  .proj{padding:62px 0}
+  .hero{min-height:76vh}
+  .wrap{padding:0 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="hero">
+<img src="img/1845-rimrock-canyon-road-01.jpg" alt="A house above Rimrock Canyon, Laguna Beach">
+<div class="scrim"></div><div class="inner"><div class="wrap">
+<h1>Kirk Saunders<br><em>Architect</em></h1>
+<p class="sub">Retired architect based in Laguna Beach, California.</p>
+</div></div></header>
+<section class="about"><div class="wrap">
+<p class="mono">About</p>
+<p class="lead">For over 30 years in Laguna Beach, and the last 12 in Burgundy, France as well, Kirk Saunders designed high-quality custom homes, offices, and retail spaces.</p>
+<div class="cols">
+<p>Kirk specialized in a style he calls &ldquo;Modern Rustic.&rdquo; Kirk&rsquo;s projects focus on sustainability and re-used materials. He crafted every home with the client in mind, tailoring the house to their lifestyle and aesthetic preferences.</p>
+<p>Kirk coupled a unique passion and design philosophy as an architect with a history of practical experience as a contractor. He knew anything he designed he could build with his two hands. Kirk&rsquo;s guarantee was that it would not only be beautiful but also buildable.</p>
+</div>
+<p class="closing">This website is a portfolio of Kirk&rsquo;s favorite projects.</p>
+</div></section>
+<section class="index"><div class="wrap"><p class="mono">Selected work</p>
+<ol>
+<li><a href="#p1"><span class="yr">2006</span><span class="nm">1845 Rimrock Canyon Road</span><span class="dot"></span></a></li>
+<li><a href="#p2"><span class="yr">2020</span><span class="nm">1368 Ensenada Street</span><span class="dot"></span></a></li>
+<li><a href="#p3"><span class="yr">2015</span><span class="nm">1031 Marine Drive</span><span class="dot"></span></a></li>
+<li><a href="#p4"><span class="yr">2014</span><span class="nm">1000 Flamingo Road</span><span class="dot"></span></a></li>
+<li><a href="#p5"><span class="yr">2017</span><span class="nm">500 Mystic Way</span><span class="dot"></span></a></li>
+<li><a href="#p6"><span class="yr">2018</span><span class="nm">2590 Iris Way</span><span class="dot"></span></a></li>
+<li><a href="#p7"><span class="yr">2023</span><span class="nm">1019 Marine Drive</span><span class="dot"></span></a></li>
+<li><a href="#p8"><span class="yr">2021</span><span class="nm">1285 Glenneyre Street</span><span class="dot"></span></a></li>
+<li><a href="#p9"><span class="yr">2001</span><span class="nm">1580 Skyline Drive</span><span class="dot"></span></a></li>
+<li><a href="#p10"><span class="yr">2003</span><span class="nm">295 Forest Avenue</span><span class="dot"></span></a></li>
+<li><a href="#p11"><span class="yr">2003</span><span class="nm">1760 Palm Drive</span><span class="dot"></span></a></li>
+</ol></div></section>
+<section class="proj" id="p1"><div class="wrap">
+<div class="head"><div>
+<p class="mono">2006 · Project 01</p>
+<h2>1845 Rimrock Canyon Road</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 2,607 sq ft + 640 sq ft guest house · New home</p>
+</div>
+<div><blockquote style="margin:0"><p>&ldquo;A modern barn was the strongest image I had while formulating the look and feel of the home. The barn aesthetic carries through to the interior with high ceilings, heavy wood trusses, simple materials and an open plan.&rdquo;</p><p class="mono attr">Kirk Saunders</p></blockquote></div>
+</div>
+<figure class="heroshot"><button data-full="img/1845-rimrock-canyon-road-01.jpg" data-cap="The house from the approach"><img src="img/1845-rimrock-canyon-road-01.jpg" alt="The house from the approach" loading="lazy"></button><figcaption>The house from the approach</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1845-rimrock-canyon-road-02.jpg" data-cap="Set into the slope above Rimrock Canyon"><img src="img/1845-rimrock-canyon-road-02--t.jpg" alt="Set into the slope above Rimrock Canyon" loading="lazy"></button><figcaption>Set into the slope above Rimrock Canyon</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-03.jpg" data-cap="The curved tower and standing-seam roof"><img src="img/1845-rimrock-canyon-road-03--t.jpg" alt="The curved tower and standing-seam roof" loading="lazy"></button><figcaption>The curved tower and standing-seam roof</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-04.jpg" data-cap="The house along the canyon ridge"><img src="img/1845-rimrock-canyon-road-04--t.jpg" alt="The house along the canyon ridge" loading="lazy"></button><figcaption>The house along the canyon ridge</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-05.jpg" data-cap="Stair treads reclaimed from Kona Lanes"><img src="img/1845-rimrock-canyon-road-05--t.jpg" alt="Stair treads reclaimed from Kona Lanes" loading="lazy"></button><figcaption>Stair treads reclaimed from Kona Lanes</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-06.jpg" data-cap="Hall, with exposed trusses"><img src="img/1845-rimrock-canyon-road-06--t.jpg" alt="Hall, with exposed trusses" loading="lazy"></button><figcaption>Hall, with exposed trusses</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-07.jpg" data-cap="Dining room"><img src="img/1845-rimrock-canyon-road-07--t.jpg" alt="Dining room" loading="lazy"></button><figcaption>Dining room</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-08.jpg" data-cap="Kitchen"><img src="img/1845-rimrock-canyon-road-08--t.jpg" alt="Kitchen" loading="lazy"></button><figcaption>Kitchen</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-09.jpg" data-cap="Covered deck"><img src="img/1845-rimrock-canyon-road-09--t.jpg" alt="Covered deck" loading="lazy"></button><figcaption>Covered deck</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-10.jpg" data-cap="Bedroom"><img src="img/1845-rimrock-canyon-road-10--t.jpg" alt="Bedroom" loading="lazy"></button><figcaption>Bedroom</figcaption></figure>
+<figure><button data-full="img/1845-rimrock-canyon-road-11.jpg" data-cap="Bath"><img src="img/1845-rimrock-canyon-road-11--t.jpg" alt="Bath" loading="lazy"></button><figcaption>Bath</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p2"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2020 · Project 02</p>
+<h2>1368 Ensenada Street</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · New home · Designed 2020–21</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1368-ensenada-street-01.jpg" data-cap="The finished house from the street, at dusk"><img src="img/1368-ensenada-street-01.jpg" alt="The finished house from the street, at dusk" loading="lazy"></button><figcaption>The finished house from the street, at dusk</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1368-ensenada-street-02.jpg" data-cap="Curved standing-seam roofs over the entry"><img src="img/1368-ensenada-street-02--t.jpg" alt="Curved standing-seam roofs over the entry" loading="lazy"></button><figcaption>Curved standing-seam roofs over the entry</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-03.jpg" data-cap="Corten garage door to the street"><img src="img/1368-ensenada-street-03--t.jpg" alt="Corten garage door to the street" loading="lazy"></button><figcaption>Corten garage door to the street</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-04.jpg" data-cap="The main living space, under the curved ceiling"><img src="img/1368-ensenada-street-04--t.jpg" alt="The main living space, under the curved ceiling" loading="lazy"></button><figcaption>The main living space, under the curved ceiling</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-05.jpg" data-cap="Kitchen, with the double-sided fireplace"><img src="img/1368-ensenada-street-05--t.jpg" alt="Kitchen, with the double-sided fireplace" loading="lazy"></button><figcaption>Kitchen, with the double-sided fireplace</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-06.jpg" data-cap="Living room, open to the canyon"><img src="img/1368-ensenada-street-06--t.jpg" alt="Living room, open to the canyon" loading="lazy"></button><figcaption>Living room, open to the canyon</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-07.jpg" data-cap="Framed and roofed, at sunset"><img src="img/1368-ensenada-street-07--t.jpg" alt="Framed and roofed, at sunset" loading="lazy"></button><figcaption>Framed and roofed, at sunset</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-08.jpg" data-cap="Setting a roof beam"><img src="img/1368-ensenada-street-08--t.jpg" alt="Setting a roof beam" loading="lazy"></button><figcaption>Setting a roof beam</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-09.jpg" data-cap="A curved beam coming in by crane"><img src="img/1368-ensenada-street-09--t.jpg" alt="A curved beam coming in by crane" loading="lazy"></button><figcaption>A curved beam coming in by crane</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-10.jpg" data-cap="Roof framing from below"><img src="img/1368-ensenada-street-10--t.jpg" alt="Roof framing from below" loading="lazy"></button><figcaption>Roof framing from below</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-11.jpg" data-cap="Inside the frame, looking out"><img src="img/1368-ensenada-street-11--t.jpg" alt="Inside the frame, looking out" loading="lazy"></button><figcaption>Inside the frame, looking out</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-12.jpg" data-cap="The curved ceiling taking shape"><img src="img/1368-ensenada-street-12--t.jpg" alt="The curved ceiling taking shape" loading="lazy"></button><figcaption>The curved ceiling taking shape</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-13.jpg" data-cap="The site at dusk, mid-construction"><img src="img/1368-ensenada-street-13--t.jpg" alt="The site at dusk, mid-construction" loading="lazy"></button><figcaption>The site at dusk, mid-construction</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-14.jpg" data-cap="Sheet A3.1 — south and west elevations, design development"><img src="img/1368-ensenada-street-14--t.jpg" alt="Sheet A3.1 — south and west elevations, design development" loading="lazy"></button><figcaption>Sheet A3.1 — south and west elevations, design development</figcaption></figure>
+<figure><button data-full="img/1368-ensenada-street-15.jpg" data-cap="Sheet A3.2 — north and east elevations, design development"><img src="img/1368-ensenada-street-15--t.jpg" alt="Sheet A3.2 — north and east elevations, design development" loading="lazy"></button><figcaption>Sheet A3.2 — north and east elevations, design development</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p3"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2015 · Project 03</p>
+<h2>1031 Marine Drive</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 4,662 sq ft · Whole-house remodel</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1031-marine-drive-01.jpg" data-cap="Terrace and pool at dusk"><img src="img/1031-marine-drive-01.jpg" alt="Terrace and pool at dusk" loading="lazy"></button><figcaption>Terrace and pool at dusk</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1031-marine-drive-02.jpg" data-cap="The house at dusk"><img src="img/1031-marine-drive-02--t.jpg" alt="The house at dusk" loading="lazy"></button><figcaption>The house at dusk</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-03.jpg" data-cap="Roofline and upper terrace"><img src="img/1031-marine-drive-03--t.jpg" alt="Roofline and upper terrace" loading="lazy"></button><figcaption>Roofline and upper terrace</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-04.jpg" data-cap="Terrace, looking out"><img src="img/1031-marine-drive-04--t.jpg" alt="Terrace, looking out" loading="lazy"></button><figcaption>Terrace, looking out</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-05.jpg" data-cap="Living level, opened to the view"><img src="img/1031-marine-drive-05--t.jpg" alt="Living level, opened to the view" loading="lazy"></button><figcaption>Living level, opened to the view</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-06.jpg" data-cap="Living and dining"><img src="img/1031-marine-drive-06--t.jpg" alt="Living and dining" loading="lazy"></button><figcaption>Living and dining</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-07.jpg" data-cap="Fireplace and seating"><img src="img/1031-marine-drive-07--t.jpg" alt="Fireplace and seating" loading="lazy"></button><figcaption>Fireplace and seating</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-08.jpg" data-cap="Kitchen"><img src="img/1031-marine-drive-08--t.jpg" alt="Kitchen" loading="lazy"></button><figcaption>Kitchen</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-09.jpg" data-cap="Principal bedroom"><img src="img/1031-marine-drive-09--t.jpg" alt="Principal bedroom" loading="lazy"></button><figcaption>Principal bedroom</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-10.jpg" data-cap="Bedroom, looking to the water"><img src="img/1031-marine-drive-10--t.jpg" alt="Bedroom, looking to the water" loading="lazy"></button><figcaption>Bedroom, looking to the water</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-11.jpg" data-cap="Bath"><img src="img/1031-marine-drive-11--t.jpg" alt="Bath" loading="lazy"></button><figcaption>Bath</figcaption></figure>
+<figure><button data-full="img/1031-marine-drive-12.jpg" data-cap="Wine wall and sitting area"><img src="img/1031-marine-drive-12--t.jpg" alt="Wine wall and sitting area" loading="lazy"></button><figcaption>Wine wall and sitting area</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p4"><div class="wrap">
+<div class="head"><div>
+<p class="mono">2014 · Project 04</p>
+<h2>1000 Flamingo Road</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 10,178 sq ft · New construction</p>
+</div>
+<div><blockquote style="margin:0"><p>&ldquo;The task was to better connect the house with its environment and to embrace the entire panorama of the view. In an attempt to reduce the apparent mass, we went with color-blocks in two shades of stucco, wood slats to add texture and copper details on the roofline to create a warmer feel.&rdquo;</p><p class="mono attr">Kirk Saunders</p></blockquote></div>
+</div>
+<figure class="heroshot"><button data-full="img/1000-flamingo-road-01.jpg" data-cap="The house at twilight"><img src="img/1000-flamingo-road-01.jpg" alt="The house at twilight" loading="lazy"></button><figcaption>The house at twilight</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1000-flamingo-road-02.jpg" data-cap="Recording studio"><img src="img/1000-flamingo-road-02--t.jpg" alt="Recording studio" loading="lazy"></button><figcaption>Recording studio</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-03.jpg" data-cap="Studio, instrument wall"><img src="img/1000-flamingo-road-03--t.jpg" alt="Studio, instrument wall" loading="lazy"></button><figcaption>Studio, instrument wall</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-04.jpg" data-cap="Wine room"><img src="img/1000-flamingo-road-04--t.jpg" alt="Wine room" loading="lazy"></button><figcaption>Wine room</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-05.jpg" data-cap="Dining, with the canyon beyond"><img src="img/1000-flamingo-road-05--t.jpg" alt="Dining, with the canyon beyond" loading="lazy"></button><figcaption>Dining, with the canyon beyond</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-06.jpg" data-cap="Dining room"><img src="img/1000-flamingo-road-06--t.jpg" alt="Dining room" loading="lazy"></button><figcaption>Dining room</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-07.jpg" data-cap="Living room fireplace"><img src="img/1000-flamingo-road-07--t.jpg" alt="Living room fireplace" loading="lazy"></button><figcaption>Living room fireplace</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-08.jpg" data-cap="Kitchen and bar"><img src="img/1000-flamingo-road-08--t.jpg" alt="Kitchen and bar" loading="lazy"></button><figcaption>Kitchen and bar</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-09.jpg" data-cap="Living room"><img src="img/1000-flamingo-road-09--t.jpg" alt="Living room" loading="lazy"></button><figcaption>Living room</figcaption></figure>
+<figure><button data-full="img/1000-flamingo-road-10.jpg" data-cap="Bedroom"><img src="img/1000-flamingo-road-10--t.jpg" alt="Bedroom" loading="lazy"></button><figcaption>Bedroom</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p5"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2017 · Project 05</p>
+<h2>500 Mystic Way</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 4,265 sq ft · New home</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/500-mystic-way-01.jpg" data-cap="The garden elevation and pool terrace"><img src="img/500-mystic-way-01.jpg" alt="The garden elevation and pool terrace" loading="lazy"></button><figcaption>The garden elevation and pool terrace</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/500-mystic-way-02.jpg" data-cap="Entry court"><img src="img/500-mystic-way-02--t.jpg" alt="Entry court" loading="lazy"></button><figcaption>Entry court</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-03.jpg" data-cap="Pool terrace"><img src="img/500-mystic-way-03--t.jpg" alt="Pool terrace" loading="lazy"></button><figcaption>Pool terrace</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-04.jpg" data-cap="The house set into the Mystic Hills slope"><img src="img/500-mystic-way-04--t.jpg" alt="The house set into the Mystic Hills slope" loading="lazy"></button><figcaption>The house set into the Mystic Hills slope</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-05.jpg" data-cap="Timber framing above the canyon"><img src="img/500-mystic-way-05--t.jpg" alt="Timber framing above the canyon" loading="lazy"></button><figcaption>Timber framing above the canyon</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-06.jpg" data-cap="Steel and concrete, early in the build"><img src="img/500-mystic-way-06--t.jpg" alt="Steel and concrete, early in the build" loading="lazy"></button><figcaption>Steel and concrete, early in the build</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-07.jpg" data-cap="Pouring the deck"><img src="img/500-mystic-way-07--t.jpg" alt="Pouring the deck" loading="lazy"></button><figcaption>Pouring the deck</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-08.jpg" data-cap="Front elevation with landscape — presentation drawing"><img src="img/500-mystic-way-08--t.jpg" alt="Front elevation with landscape — presentation drawing" loading="lazy"></button><figcaption>Front elevation with landscape — presentation drawing</figcaption></figure>
+<figure><button data-full="img/500-mystic-way-09.jpg" data-cap="Massing study"><img src="img/500-mystic-way-09--t.jpg" alt="Massing study" loading="lazy"></button><figcaption>Massing study</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p6"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2018 · Project 06</p>
+<h2>2590 Iris Way</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 1,396 sq ft · New home</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/2590-iris-way-01.jpg" data-cap="The street elevation, in stone and dark metal"><img src="img/2590-iris-way-01.jpg" alt="The street elevation, in stone and dark metal" loading="lazy"></button><figcaption>The street elevation, in stone and dark metal</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/2590-iris-way-02.jpg" data-cap="The house at dusk"><img src="img/2590-iris-way-02--t.jpg" alt="The house at dusk" loading="lazy"></button><figcaption>The house at dusk</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-03.jpg" data-cap="Evening, from the lane above the ocean"><img src="img/2590-iris-way-03--t.jpg" alt="Evening, from the lane above the ocean" loading="lazy"></button><figcaption>Evening, from the lane above the ocean</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-04.jpg" data-cap="Entry"><img src="img/2590-iris-way-04--t.jpg" alt="Entry" loading="lazy"></button><figcaption>Entry</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-05.jpg" data-cap="The path along the stone wall"><img src="img/2590-iris-way-05--t.jpg" alt="The path along the stone wall" loading="lazy"></button><figcaption>The path along the stone wall</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-06.jpg" data-cap="Living room and fireplace, open to the water"><img src="img/2590-iris-way-06--t.jpg" alt="Living room and fireplace, open to the water" loading="lazy"></button><figcaption>Living room and fireplace, open to the water</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-07.jpg" data-cap="The stair running up through the plan"><img src="img/2590-iris-way-07--t.jpg" alt="The stair running up through the plan" loading="lazy"></button><figcaption>The stair running up through the plan</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-08.jpg" data-cap="Kitchen and living, facing west"><img src="img/2590-iris-way-08--t.jpg" alt="Kitchen and living, facing west" loading="lazy"></button><figcaption>Kitchen and living, facing west</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-09.jpg" data-cap="Bedroom"><img src="img/2590-iris-way-09--t.jpg" alt="Bedroom" loading="lazy"></button><figcaption>Bedroom</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-10.jpg" data-cap="Study"><img src="img/2590-iris-way-10--t.jpg" alt="Study" loading="lazy"></button><figcaption>Study</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-11.jpg" data-cap="Terrace"><img src="img/2590-iris-way-11--t.jpg" alt="Terrace" loading="lazy"></button><figcaption>Terrace</figcaption></figure>
+<figure><button data-full="img/2590-iris-way-12.jpg" data-cap="The house on its slope, from above"><img src="img/2590-iris-way-12--t.jpg" alt="The house on its slope, from above" loading="lazy"></button><figcaption>The house on its slope, from above</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p7"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2023 · Project 07</p>
+<h2>1019 Marine Drive</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 3,652 sq ft · New home</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1019-marine-drive-01.jpg" data-cap="The house from below, over the spa terrace"><img src="img/1019-marine-drive-01.jpg" alt="The house from below, over the spa terrace" loading="lazy"></button><figcaption>The house from below, over the spa terrace</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1019-marine-drive-02.jpg" data-cap="The entry, under the curved soffit"><img src="img/1019-marine-drive-02--t.jpg" alt="The entry, under the curved soffit" loading="lazy"></button><figcaption>The entry, under the curved soffit</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-03.jpg" data-cap="Slate roofs curving over the plan"><img src="img/1019-marine-drive-03--t.jpg" alt="Slate roofs curving over the plan" loading="lazy"></button><figcaption>Slate roofs curving over the plan</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-04.jpg" data-cap="From the street"><img src="img/1019-marine-drive-04--t.jpg" alt="From the street" loading="lazy"></button><figcaption>From the street</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-05.jpg" data-cap="Terrace and firepit above the water"><img src="img/1019-marine-drive-05--t.jpg" alt="Terrace and firepit above the water" loading="lazy"></button><figcaption>Terrace and firepit above the water</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-06.jpg" data-cap="Living room, with the glass wall drawn back"><img src="img/1019-marine-drive-06--t.jpg" alt="Living room, with the glass wall drawn back" loading="lazy"></button><figcaption>Living room, with the glass wall drawn back</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-07.jpg" data-cap="Living, kitchen and bar running together"><img src="img/1019-marine-drive-07--t.jpg" alt="Living, kitchen and bar running together" loading="lazy"></button><figcaption>Living, kitchen and bar running together</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-08.jpg" data-cap="The stair, in white oak and glass"><img src="img/1019-marine-drive-08--t.jpg" alt="The stair, in white oak and glass" loading="lazy"></button><figcaption>The stair, in white oak and glass</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-09.jpg" data-cap="Cantilevered treads"><img src="img/1019-marine-drive-09--t.jpg" alt="Cantilevered treads" loading="lazy"></button><figcaption>Cantilevered treads</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-10.jpg" data-cap="Kitchen, in walnut and Calacatta marble"><img src="img/1019-marine-drive-10--t.jpg" alt="Kitchen, in walnut and Calacatta marble" loading="lazy"></button><figcaption>Kitchen, in walnut and Calacatta marble</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-11.jpg" data-cap="The bar"><img src="img/1019-marine-drive-11--t.jpg" alt="The bar" loading="lazy"></button><figcaption>The bar</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-12.jpg" data-cap="Primary bedroom"><img src="img/1019-marine-drive-12--t.jpg" alt="Primary bedroom" loading="lazy"></button><figcaption>Primary bedroom</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-13.jpg" data-cap="Primary bath"><img src="img/1019-marine-drive-13--t.jpg" alt="Primary bath" loading="lazy"></button><figcaption>Primary bath</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-14.jpg" data-cap="Home office"><img src="img/1019-marine-drive-14--t.jpg" alt="Home office" loading="lazy"></button><figcaption>Home office</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-15.jpg" data-cap="Wine room"><img src="img/1019-marine-drive-15--t.jpg" alt="Wine room" loading="lazy"></button><figcaption>Wine room</figcaption></figure>
+<figure><button data-full="img/1019-marine-drive-16.jpg" data-cap="White oak pivot door at the foyer"><img src="img/1019-marine-drive-16--t.jpg" alt="White oak pivot door at the foyer" loading="lazy"></button><figcaption>White oak pivot door at the foyer</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p8"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2021 · Project 08</p>
+<h2>1285 Glenneyre Street</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 1,485 sq ft · Office remodel</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1285-glenneyre-street-01.jpg" data-cap="The corner of Glenneyre and Cress, as built"><img src="img/1285-glenneyre-street-01.jpg" alt="The corner of Glenneyre and Cress, as built" loading="lazy"></button><figcaption>The corner of Glenneyre and Cress, as built</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1285-glenneyre-street-02.jpg" data-cap="The angled roof from the crosswalk"><img src="img/1285-glenneyre-street-02--t.jpg" alt="The angled roof from the crosswalk" loading="lazy"></button><figcaption>The angled roof from the crosswalk</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-03.jpg" data-cap="Glenneyre Street frontage"><img src="img/1285-glenneyre-street-03--t.jpg" alt="Glenneyre Street frontage" loading="lazy"></button><figcaption>Glenneyre Street frontage</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-04.jpg" data-cap="Across the forecourt"><img src="img/1285-glenneyre-street-04--t.jpg" alt="Across the forecourt" loading="lazy"></button><figcaption>Across the forecourt</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-05.jpg" data-cap="The Cress Street side and parking court"><img src="img/1285-glenneyre-street-05--t.jpg" alt="The Cress Street side and parking court" loading="lazy"></button><figcaption>The Cress Street side and parking court</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-06.jpg" data-cap="Glenneyre Street elevation, as built"><img src="img/1285-glenneyre-street-06--t.jpg" alt="Glenneyre Street elevation, as built" loading="lazy"></button><figcaption>Glenneyre Street elevation, as built</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-07.jpg" data-cap="Cress Street frontage"><img src="img/1285-glenneyre-street-07--t.jpg" alt="Cress Street frontage" loading="lazy"></button><figcaption>Cress Street frontage</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-08.jpg" data-cap="Cress Street elevation, as built"><img src="img/1285-glenneyre-street-08--t.jpg" alt="Cress Street elevation, as built" loading="lazy"></button><figcaption>Cress Street elevation, as built</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-09.jpg" data-cap="Glenneyre Street elevation — drawing for the later 2023 addition"><img src="img/1285-glenneyre-street-09--t.jpg" alt="Glenneyre Street elevation — drawing for the later 2023 addition" loading="lazy"></button><figcaption>Glenneyre Street elevation — drawing for the later 2023 addition</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-10.jpg" data-cap="Cress Street elevation — drawing for the later 2023 addition"><img src="img/1285-glenneyre-street-10--t.jpg" alt="Cress Street elevation — drawing for the later 2023 addition" loading="lazy"></button><figcaption>Cress Street elevation — drawing for the later 2023 addition</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-11.jpg" data-cap="Photomontage — proposed 2023 addition"><img src="img/1285-glenneyre-street-11--t.jpg" alt="Photomontage — proposed 2023 addition" loading="lazy"></button><figcaption>Photomontage — proposed 2023 addition</figcaption></figure>
+<figure><button data-full="img/1285-glenneyre-street-12.jpg" data-cap="Photomontage — proposed 2023 addition"><img src="img/1285-glenneyre-street-12--t.jpg" alt="Photomontage — proposed 2023 addition" loading="lazy"></button><figcaption>Photomontage — proposed 2023 addition</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p9"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2001 · Project 09</p>
+<h2>1580 Skyline Drive</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 3,000 sq ft · New home</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1580-skyline-drive-01.jpg" data-cap="The house stepping down the slope"><img src="img/1580-skyline-drive-01.jpg" alt="The house stepping down the slope" loading="lazy"></button><figcaption>The house stepping down the slope</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1580-skyline-drive-02.jpg" data-cap="Living room, under the exposed timber ceiling"><img src="img/1580-skyline-drive-02--t.jpg" alt="Living room, under the exposed timber ceiling" loading="lazy"></button><figcaption>Living room, under the exposed timber ceiling</figcaption></figure>
+<figure><button data-full="img/1580-skyline-drive-03.jpg" data-cap="Dining, with the clerestory band above"><img src="img/1580-skyline-drive-03--t.jpg" alt="Dining, with the clerestory band above" loading="lazy"></button><figcaption>Dining, with the clerestory band above</figcaption></figure>
+<figure><button data-full="img/1580-skyline-drive-04.jpg" data-cap="Kitchen"><img src="img/1580-skyline-drive-04--t.jpg" alt="Kitchen" loading="lazy"></button><figcaption>Kitchen</figcaption></figure>
+<figure><button data-full="img/1580-skyline-drive-05.jpg" data-cap="Living room"><img src="img/1580-skyline-drive-05--t.jpg" alt="Living room" loading="lazy"></button><figcaption>Living room</figcaption></figure>
+<figure><button data-full="img/1580-skyline-drive-06.jpg" data-cap="Bedroom, facing the view"><img src="img/1580-skyline-drive-06--t.jpg" alt="Bedroom, facing the view" loading="lazy"></button><figcaption>Bedroom, facing the view</figcaption></figure>
+<figure><button data-full="img/1580-skyline-drive-07.jpg" data-cap="Bedroom"><img src="img/1580-skyline-drive-07--t.jpg" alt="Bedroom" loading="lazy"></button><figcaption>Bedroom</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p10"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2003 · Project 10</p>
+<h2>295 Forest Avenue</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 2,820 sq ft · Facade renovation and tenant improvements</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/295-forest-avenue-01.jpg" data-cap="The Forest Avenue shopfront"><img src="img/295-forest-avenue-01.jpg" alt="The Forest Avenue shopfront" loading="lazy"></button><figcaption>The Forest Avenue shopfront</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/295-forest-avenue-02.jpg" data-cap="Timber gable bracket over the entry"><img src="img/295-forest-avenue-02--t.jpg" alt="Timber gable bracket over the entry" loading="lazy"></button><figcaption>Timber gable bracket over the entry</figcaption></figure>
+<figure><button data-full="img/295-forest-avenue-03.jpg" data-cap="The steel glazing line along the street"><img src="img/295-forest-avenue-03--t.jpg" alt="The steel glazing line along the street" loading="lazy"></button><figcaption>The steel glazing line along the street</figcaption></figure>
+</div>
+</div></section>
+<section class="proj" id="p11"><div class="wrap">
+<div class="head solo"><div>
+<p class="mono">2003 · Project 11</p>
+<h2>1760 Palm Drive</h2>
+<p class="meta"><span class="city">Laguna Beach</span> · 2,027 sq ft · Addition and remodel</p>
+</div>
+</div>
+<figure class="heroshot"><button data-full="img/1760-palm-drive-01.jpg" data-cap="Entry porch and timber brackets"><img src="img/1760-palm-drive-01.jpg" alt="Entry porch and timber brackets" loading="lazy"></button><figcaption>Entry porch and timber brackets</figcaption></figure>
+<div class="gal">
+<figure><button data-full="img/1760-palm-drive-02.jpg" data-cap="The living room fireplace"><img src="img/1760-palm-drive-02--t.jpg" alt="The living room fireplace" loading="lazy"></button><figcaption>The living room fireplace</figcaption></figure>
+<figure><button data-full="img/1760-palm-drive-03.jpg" data-cap="The garden elevation at dusk"><img src="img/1760-palm-drive-03--t.jpg" alt="The garden elevation at dusk" loading="lazy"></button><figcaption>The garden elevation at dusk</figcaption></figure>
+</div>
+</div></section>
+<footer><div class="wrap">
+<p class="note">A portfolio of selected projects, 2001&ndash;2023. All photographs are shared with the owners&rsquo; permission.</p>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photograph"><button class="x" id="lbx" aria-label="Close">&times;</button><button class="nav prev" id="lbp" aria-label="Previous">&#8249;</button><button class="nav next" id="lbn" aria-label="Next">&#8250;</button><img id="lbimg" src="" alt=""><p class="cap" id="lbcap"></p></div>
+<script>
+(function(){
+  var items=[],cur=0;
+  var lb=document.getElementById('lb'),im=document.getElementById('lbimg'),cp=document.getElementById('lbcap');
+  document.querySelectorAll('.gal button, .heroshot button').forEach(function(b){
+    items.push(b); b.addEventListener('click',function(){ open(items.indexOf(b)); });
+  });
+  function open(i){ cur=i; var b=items[i]; if(!b) return;
+    im.src=b.dataset.full; im.alt=b.dataset.cap||''; cp.textContent=b.dataset.cap||'';
+    lb.classList.add('on'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('on'); im.removeAttribute('src'); document.body.style.overflow=''; }
+  function step(d){ open((cur+d+items.length)%items.length); }
+  document.getElementById('lbx').addEventListener('click',close);
+  document.getElementById('lbp').addEventListener('click',function(ev){ev.stopPropagation();step(-1)});
+  document.getElementById('lbn').addEventListener('click',function(ev){ev.stopPropagation();step(1)});
+  lb.addEventListener('click',function(ev){ if(ev.target===lb||ev.target===im) close(); });
+  document.addEventListener('keydown',function(ev){
+    if(!lb.classList.contains('on'))return;
+    if(ev.key==='Escape')close(); else if(ev.key==='ArrowLeft')step(-1); else if(ev.key==='ArrowRight')step(1);
+  });
+})();
+</script>
+</body></html>
